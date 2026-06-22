@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+
+  --color-brand-50: #f4f6fb;
+  --color-brand-100: #e8ecf6;
+  --color-brand-200: #c6d0ea;
+  --color-brand-300: #93a8d9;
+  --color-brand-400: #597bc1;
+  --color-brand-500: #3c5fa6;
+  --color-brand-600: #2e4a87;
+  --color-brand-700: #1b2e5a;
+  --color-brand-800: #0f1c3f;
+  --color-brand-900: #081026;
+  
+  --color-accent-teal: #0ea5e9;
+  --color-accent-orange: #f97316;
+  --color-accent-green: #10b981;
+  --color-accent-red: #ef4444;
+}
+
+/* Custom scrollbars, glassmorphism, animations and helpers */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.shadow-premium {
+  box-shadow: 0 10px 30px -5px rgba(27, 46, 90, 0.06), 0 4px 12px -2px rgba(27, 46, 90, 0.03);
+}
+
+.border-soft {
+  border: 1px solid rgba(27, 46, 90, 0.08);
+}
+
+/* Hide scrollbar default */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Animation custom utilities */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in-scale {
+  animation: fadeInScale 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Reset #root styling from the default scaffold */
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: none !important;
+  min-height: 100vh !important;
+  display: block !important;
+  background: #f8fafc;
+}
